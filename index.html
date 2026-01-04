@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wide Mind | Full-Stack Developer</title>
+  <style>
+    /* Reset & Base */
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Inter', sans-serif; background:#f5f5f5; color:#333; line-height:1.6; }
+    a { color:#1e90ff; text-decoration:none; }
+    a:hover { text-decoration:underline; }
+
+    /* Container */
+    .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+
+    /* Header */
+    header { text-align: center; padding: 50px 20px; background:#1e90ff; color:#fff; }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; }
+    header p { font-size: 1.2rem; }
+
+    /* Sections */
+    section { padding: 40px 0; }
+    section h2 { font-size: 1.8rem; margin-bottom: 15px; color:#1e90ff; text-align:center; }
+    section p { text-align:center; max-width: 700px; margin: 0 auto 20px; }
+
+    /* Screenshots */
+    .screenshots { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+    .screenshots a { display:block; border: 2px solid #ddd; border-radius:8px; overflow:hidden; transition: transform 0.2s, border-color 0.2s; }
+    .screenshots a:hover { transform: scale(1.05); border-color:#1e90ff; }
+    .screenshots img { width:250px; height:150px; object-fit:cover; display:block; }
+
+    /* Buttons */
+    .btn { display:inline-block; padding:10px 20px; background:#1e90ff; color:#fff; border-radius:5px; transition: background 0.2s; }
+    .btn:hover { background:#0d6efd; }
+
+    /* Footer */
+    footer { text-align:center; padding:20px; font-size:0.9rem; color:#555; }
+
+    /* Responsive */
+    @media(max-width:600px){
+      .screenshots img { width:100%; height:auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Wide Mind</h1>
+    <p>Full-Stack Web Developer | Python, Flask, HTML/CSS/JS</p>
+  </header>
+
+  <div class="container">
+
+    <section id="about">
+      <h2>Who Am I?</h2>
+      <p>I build full-stack web applications from scratch, handling everything from frontend to backend and deployment.</p>
+    </section>
+
+    <section id="work">
+      <h2>What Do I Build?</h2>
+      <p>Educational platforms, personal projects, and web apps with authentication, paid content, and full deployment.</p>
+    </section>
+    
+    <section id="screenshots">
+      <h2>Selected Project | Wide Mind Tutorials</h2>
+      <p>An educational web platform with authentication, protected content, and payment-ready structure.</p>
+<ul>
+  <li>User authentication</li>
+  <li>Course & materials system</li>
+  <li>Payment system integration</li>
+  <li>Live deployment</li>
+</ul>
+      <div class="screenshots">
+        <a href="https://wide-mind-tutorial.onrender.com" target="_blank">
+          <img src="screenshot1.png" alt="Login Page">
+        </a>
+        <a href="https://wide-mind-tutorial.onrender.com" target="_blank">
+          <img src="screenshot2.png" alt="Dashboard">
+        </a>
+        <a href="https://wide-mind-tutorial.onrender.com" target="_blank">
+          <img src="screenshot3.png" alt="Course Page">
+        </a>
+      </div>
+    </section>
+
+    <section id="demo">
+      <h2>Live Demo</h2>
+      <p><a class="btn" href="https://wide-mind-tutorial.onrender.com" target="_blank">View Full Demo</a></p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><a class="contact-btn" href="mailto:widemindproduction@gmail.com" onclick="window.location='mailto:widemindproduction@gmail.com'; return false;">Email</a></p>
+    </section>
+
+  </div>
+<footer>
+    <p>
+    Available for remote contract and short-term projects.</p>
+    <p>© 2026 Wide Mind. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
